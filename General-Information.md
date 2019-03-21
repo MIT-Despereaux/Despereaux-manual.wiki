@@ -1,0 +1,1 @@
+These pages contain information that should generally be useful for Cryoconcepts fridges.
