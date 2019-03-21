@@ -1,14 +1,14 @@
-# Restarting a Failed Cooldown
+## Restarting a Failed Cooldown
 
 Once automation is stopped, it can be restarted by clicking on the Cryoconcepts logo in the top left of the software. This will require the user to enter the fridge software password, then it will bring up a menu with advanced options. Select restart, select the current step where the automation was stopped, and click OK to restart the cooldown.
 
-# Cleaning Lines and Cold Trap Regeneration
+## Cleaning Lines and Cold Trap Regeneration
 
 After every cooldown, the cold trap should be regenerated. Make sure to record K5 after the cold trap has been left at room temperature for 1 hour, so the level of contamination after each cooldown can be tracked.
 
 If there was a problem with the cooldown indicating dirty mix, such as a suspected blockage of the lines, then the lines and the mix should also be cleaned. Depending on the level of contamination, repeatedly cleaning the lines then regenerating the cold trap may be necessary.
 
-## Cleaning Lines (As necessary):
+### Cleaning Lines (As necessary):
 
 1. Ensure the cold trap dewar is filled with LN
 2. Circulate mix in order to move anything that was frozen in the lines into the cold trap.
@@ -26,7 +26,7 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
     * Open V26. Close V12 and V9. Collect all mixture in the tank.
     * Close Vm11. Turn off roughing pump NX20 and close all valves.
 
-## Cold Trap Regeneration (After every cooldown):
+### Cold Trap Regeneration (After every cooldown):
 
 1. Store extra mixture between V2 and V3. Note that the indicator showing the percentage of mix in the tank will read 0%, because it uses K6 to determine the amount of mix in the tank. Check the physical gauge on the tank if you need to know the tank pressure.
     * Ensure Vm11 and Vm18 are closed.
