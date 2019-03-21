@@ -2,7 +2,7 @@ The fridge is designed such that the pulse tube (PT) head should be electrically
 
 (Note that the two frames are not isolated from one another, and we should expect a 0.5 Ohm resistance between, for example, a bolt in one frame and a bolt in the other frame).
 
-[See this .docx file for pictures and instructions from Olivier](/files/procedure_MIT_PT_realign.docx "PT Realignment")
+See the procedure_MIT_PT_realign.docx file in the main repo for pictures and instructions from Olivier.
 
 This procedure is most easily done when the vacuum on the dilution lines is broken. When Olivier visited, we were in the middle of cooling down (around 100 K), and he broke the vacuum by pausing the cooldown and manually letting helium from the dump tank into the lines until they were around 1 atm pressure.
 
