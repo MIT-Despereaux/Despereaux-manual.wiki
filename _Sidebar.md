@@ -1,7 +1,7 @@
 ## [[Desperaux Wiki|Home]]
 
 #### [[General Information|General Information]]  
-[[Restart a Cooldown|Restarting a Failed Cooldown]]  
+[[Restart/Abort a Cooldown|Restarting or Aborting a Failed Cooldown]]  
 [[Cold Trap Regeneration|Cleaning Lines and Cold Trap Regeneration]]  
 [[Thermometers and Heaters|Thermometers and Heaters]]  
 [[One Shot|Performing a One Shot Test]]  
