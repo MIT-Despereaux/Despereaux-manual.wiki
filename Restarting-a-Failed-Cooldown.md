@@ -1,3 +1,0 @@
-Once automation is stopped, it can be restarted by clicking on the Cryoconcepts logo in the top left of the software. This will require the user to enter the fridge software password, then it will bring up a menu with advanced options. Select restart, select the current step where the automation was stopped, and click OK to restart the cooldown.
-
-[[/images/example_fridge_diagram.png|Example Fridge Diagram]]
