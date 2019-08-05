@@ -7,6 +7,7 @@
 [[One Shot|Performing a One Shot Test]]  
 [[PT Head Realignment|Pulse Tube Head Realignment]]  
 [[Software Errors|Software Errors]]  
+[[Manual Mix Collection|Manual Mix Collection]]
 
 #### [[MIT Specific Information|MIT Specific Information]]  
 [[Organization|Organization]]  
