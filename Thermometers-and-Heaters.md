@@ -17,7 +17,7 @@ The iMACRT software gives control over the heaters and thermometers
 
 ## Heater Tests and PID
 
-Use the iMACRT software to access the heater settings. Make sure that the heaters are plugged in before starting, because they should be unplugged when not in use becaues the small current from the plugged in heater can increase the base temperature.
+Use the iMACRT software to access the heater settings. Make sure that the heaters are plugged in before starting. They should be unplugged when not in use becaues the small current from the plugged in heater can increase the base temperature.
 
 The default PID settingsa are 0, which will not enable the PID to work. The correct settings vary depending on which stage you are heating. We have gotten the following settings to work in the past (although there may be more optimal settings):
 
