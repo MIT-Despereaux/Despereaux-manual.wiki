@@ -1,0 +1,4 @@
+The automation software on Desperaux seems to be unable to reference to 4K because it cannot restart the pulse tubes when necessary. In general, if the fridge is cold and the pulse tubes have been stopped, the compressor will not restart if the automation software is running.
+
+To restart the cooldown, instead follow the steps in [Restart/Abort a Cooldown](Restarting-or-Aborting-a-Failed-Cooldown.md).
+When trouble shooting issues related to the compressor, be careful not to cause too many errors. If more than 6 errors occur in a short time, then the compressor will be unable to start for 30 minutes.
