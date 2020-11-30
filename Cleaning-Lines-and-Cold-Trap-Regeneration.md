@@ -42,4 +42,4 @@ Note that VB also may be used to pump out the cold trap, because it directly con
 
 # Control panel with NX6 and NX20 indicated.
 
-[[https://github.com/MIT-Despereaux/Despereaux-manual/tree/master/images/frigdge_example_control.jpg]]
+[[https://github.com/MIT-Despereaux/Despereaux-manual/blob/master/images/frigdge_example_control.jpg]]
