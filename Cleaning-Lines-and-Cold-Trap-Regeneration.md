@@ -6,7 +6,7 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
 
 1. Ensure the cold trap dewar is filled with LN
 2. Circulate mix in order to move anything that was frozen in the lines into the cold trap.
-    * Ensure that Vm18, V32, and VB (the valve between V5 and V6 with green knob) are closed
+    * Start with all valves closed and everything off. In particular, ensure that Vm18, V32, and VB (the valve between V5 and V6 with green knob) are closed.
     * Open Vm11
     * Open V26 and V12. Open V16 to equalize pressure with K4. Open V9 to equalize pressure across the compressor. Close V16. 
     * Open V5 and V6
