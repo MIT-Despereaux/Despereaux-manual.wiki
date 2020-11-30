@@ -40,4 +40,6 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
 
 Note that VB also may be used to pump out the cold trap, because it directly connects the K5 region to the OVC roughing pump. If this method is used, BE VERY CAREFUL, because if VB is left open and the fridge is started, then the mix will be pumped out.
 
+# Control panel with NX6 and NX20 indicated.
 
+[[https://github.com/MIT-Despereaux/Despereaux-manual/images/frigdge_example_control.jpg]]
