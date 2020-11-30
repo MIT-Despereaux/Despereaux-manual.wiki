@@ -22,6 +22,8 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
 
 # Cold Trap Regeneration (After every cooldown):
 
+This instruction set starts from the point that all the gas is collected into the tank and that all the valves are closed and both the pump and compressor are turned off. 
+
 1. Store extra mixture between V2 and V3. Note that the indicator showing the percentage of the mix in the tank will read 0% because it uses K6 to determine the amount of mix in the tank. Check the physical gauge on the tank if you need to know the tank pressure.
     * Ensure Vm11 and Vm18 are closed.
     * Start roughing pump NX20.
