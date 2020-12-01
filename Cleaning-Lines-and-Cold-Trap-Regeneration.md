@@ -31,7 +31,7 @@ This instruction set starts from the point that all the gas is collected into th
     * Close the valves V12, V13, and V2
     * Stop the Pump
 2. Regenerate the cold trap
-    * Turn off all pumps and close all valves. In particular, the OVC cannot be pumped out during this procedure, so you must turn off the OVC turbo and close V31. If V31 is left open and the OVC turbo is still spinning, the OVC turbo could be damaged.
+    * Turn off all pumps and close all valves. In particular, the OVC cannot be pumped out during this procedure, so you must turn off the OVC turbo and close V31. If V31 is left open and the OVC turbo is still spinning, this procedure could damage the OVC turbo.
     * Place the cold trap at room temperature
     * Wait one hour, then record K5
     * Start roughing pump NX6 (OVC roughing pump)
