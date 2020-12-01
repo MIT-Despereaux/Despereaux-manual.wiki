@@ -38,6 +38,7 @@ This instruction set starts from the point that all the gas is collected into th
     * Start roughing pump NX6 (OVC roughing pump)
     * Open V30, V32, V17, and V6
     * Heat the cold trap for at least 1 hour, or leave the cold trap at room temperature for at least 3 hours.
+    * Return the cold trap in the LN
     * Close V6, V17, V32, and V30. Turn off the roughing pump NX6 
 
 Note that VB also may be used to pump out the cold trap, because it directly connects the K5 region to the OVC roughing pump. If this method is used, BE VERY CAREFUL, because if VB is left open and the fridge is started, then the mix will be pumped out.
