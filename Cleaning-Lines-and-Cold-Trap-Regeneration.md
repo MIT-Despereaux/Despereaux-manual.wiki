@@ -6,7 +6,7 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
 
 1. Ensure the cold trap dewar is filled with LN
 2. Circulate mix in order to move anything that was frozen in the lines into the cold trap.
-    * Start with all valves closed and everything off. In particular, ensure that Vm18, V32, and VB (the valve between V5 and V6 with green knob) are closed.
+    * Start with all valves in the dilution lines closed and everything off. In particular, ensure that Vm18, V32, and VB (the valve between V5 and V6 with green knob) are closed. (It is ok to pump down the OVC during this procedure. That is, if desired, you can have the OVC roughing pump on, V30 and V31 open, and the OVC turbo on). 
     * Open Vm11
     * Open V26 and V12. Open V16 to equalize pressure with K4. Open V9 to equalize pressure across the compressor. Close V16. 
     * Open V5 and V6
@@ -17,12 +17,12 @@ If there was a problem with the cooldown indicating dirty mix, such as a suspect
     * Allow circulating as needed
       * If the mix was clean, circulate for at least 15 minutes
       * If the mix needs to be cleaned, circulate for at least 24 hours
-    * V26 stays open during the whole process. Close V12 and V9. Collect all mixture in the tank.
+    * Ensure that the path to the tank is open (V27, V5, V6, V22/V7/V1 or V17, V2, NX20, and V26). Close V12 and V9. Collect all mixture in the tank.
     * Close Vm11. Turn off roughing pump NX20 and close all valves.
 
 # Cold Trap Regeneration (After every cooldown):
 
-This instruction set starts from the point that all the gas is collected into the tank and that all the valves are closed and both the pump and compressor are turned off. If this is not the case, we can collect the gas in the tank by following instructions [here](https://github.com/MIT-Despereaux/Despereaux-manual/wiki/Restarting-or-Aborting-a-Failed-Cooldown).
+This instruction set starts from the point that all the gas is collected into the tank, that all the valves are closed and both the pump and compressor are turned off. If this is not the case, we can collect the gas in the tank by following instructions [here](https://github.com/MIT-Despereaux/Despereaux-manual/wiki/Restarting-or-Aborting-a-Failed-Cooldown).
 1. Store extra mixture between V2 and V3. Note that the indicator showing the percentage of the mix in the tank will read 0% because it uses K6 to determine the amount of mix in the tank. Check the physical gauge on the tank if you need to know the tank pressure.
     * Ensure Vm11 and Vm18 are closed.
     * Start roughing pump NX20.
@@ -31,7 +31,7 @@ This instruction set starts from the point that all the gas is collected into th
     * Close the valves V12, V13, and V2
     * Stop the Pump
 2. Regenerate the cold trap
-    * Turn off all pumps and close all valves
+    * Turn off all pumps and close all valves. In particular, the OVC cannot be pumped out during this procedure, so you must turn off the OVC turbo and close V31. If V31 is left open and the OVC turbo is still spinning, the OVC turbo could be damaged.
     * Place the cold trap at room temperature
     * Wait one hour, then record K5
     * Start roughing pump NX6 (OVC roughing pump)
