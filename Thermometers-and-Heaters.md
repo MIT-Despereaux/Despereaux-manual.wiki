@@ -17,17 +17,28 @@ The iMACRT software gives control over the heaters and thermometers
 
 ## Heater Tests and PID
 
-Use the iMACRT software to access the heater settings. Make sure that the heaters are plugged in before starting. They should be unplugged when not in use becaues the small current from the plugged in heater can increase the base temperature.
+Use the iMACRT software to access the heater settings. Make sure that the heaters are plugged in before starting. They should be unplugged when not in use because the small current from the plugged in heater can increase the base temperature.
 
 The default PID settingsa are 0, which will not enable the PID to work. The correct settings vary depending on which stage you are heating. We have gotten the following settings to work in the past (although there may be more optimal settings):
 
-* MC Heater: P = 5m, I = 200m, D = 5m, Power_max = 200 uW (A max power of 100 uW can get you to about 100 mK)
-(https://elog.lns.mit.edu:8443/Despereaux/54)
-* Still Heater: P = 0.19, I = 1, D = 0, Power_max=40mW
-(https://elog.lns.mit.edu:8443/Despereaux/50)
-If Hold or Fixed is enabled, click on it to turn it off. (Hold is used to maintain the thermometer at its current temperature. Fixed is used if you want to set a power to be applyed to the plate rather than selecting a temperature. Fixed is a good option if you can't get the PID to work). If you are unable to turn them off, try restarting the iMACRT software.
+### General:
+- When the PID parameters are "automatic", the *Hold* and *Fixed* settings (covered below) are disabled, and the set point is the desired temperature.
+- When the PID parameters are "manual", the *Hold* and *Fixed* settings are enabled. *Hold* means holding the current power level to the heater. *Fixed* means outputting the power level set in the set point. 
+- Make sure the temperature sensor are correct in the corresponding PID settings for each stage.
 
-Set the temperature that you want to hold the plate at in the "SetPoint" box. Click "Off" in order to turn the PID on.
+### MC Heater
+* MC Heater: P = 1m, I = 200m, D = 1m, Power_max = 200 uW (A max power of 100 uW can get you to about 100 mK) [Used as of 2021/07/19].
+(https://elog.lns.mit.edu:8443/Despereaux/54)
+* The MC Heater PID is set to "automatic" (though I don't see what is automated... since changing PID values are still effective in the settings [Charles]). 
+
+### Still Heater
+* Still Heater: P = 0.19, I = 1, D = 0, Power_max = 40 mW [Used as of 2021/07/19].
+(https://elog.lns.mit.edu:8443/Despereaux/50)
+* The Still Heater PID is set to "automatic". The higher the still temperature, in general the more cooling power we have since it increases the He-3 circulation rate, but higher still temperature also decreases the efficiency since He-4 is also being circulated and returning He-3 is at a higher temperature (T_i in the Wikipedia). See the [Wikipedia](https://en.wikipedia.org/wiki/Dilution_refrigerator) on dilution fridges. Generally a temperature at about 890 mK to 930 mK is good enough.
+
+* If Hold or Fixed is enabled, click on it to turn it off. (~~Hold is used to maintain the thermometer at its current temperature. Fixed is used if you want to set a power to be applyed to the plate rather than selecting a temperature. Fixed is a good option if you can't get the PID to work~~). If you are unable to turn them off, try restarting the iMACRT software.
+
+Set the temperature that you want to hold the plate at in the "SetPoint" box. Turn on the heater for the set point to take effect.
 
 See image below for an example of Still Heater settings that worked to control the temperature
 
