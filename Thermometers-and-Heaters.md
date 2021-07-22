@@ -1,3 +1,9 @@
+## Connection
+
+Both the heater and thermometers are connected through TCP/IP
+Thermometers: 192.168.0.61
+Heaters: 192.168.0.63
+
 ## Debugging Thermometers and the MACRT software
 
 The iMACRT software gives control over the heaters and thermometers
