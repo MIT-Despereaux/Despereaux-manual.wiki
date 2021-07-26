@@ -9,7 +9,9 @@ The Labber local driver folder is currently synchronized on Dropbox under `Dropb
 
 When taking data, the Labber data folder is under `C:\Measurements`. Since there are different on-going projects, currently for each project/cooldown we create a new data folder under Labber preference. Just change the data folder position when taking data for a different project. The `C:\Measurements` folder is echoed to Dropbox `Dropbox (MIT)\LNS Quantum Projects\Despereaux\Measurements` folder via SyncToy manually. To synchronize the data for online use, open up SyncToy to preview paired folder and follow the instructions.
 
-[[/images/Labber.png]]
+![image](https://github.com/MIT-Despereaux/Despereaux-manual/blob/master/images/Labber.png)
+
+![image](https://github.com/MIT-Despereaux/Despereaux-manual/blob/master/images/SyncToy.png)
 
 Labber instrument server config and measurement editor config should also be saved to corresponding data folders. The default instrument server config is stored under `Dropbox (MIT)\LNS Quantum Projects\DAQ1_PC_Settings_Backup`. It also contains other config files such as the `python` package environments `prod` and `base`. 
 
