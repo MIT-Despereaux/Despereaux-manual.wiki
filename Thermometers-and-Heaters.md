@@ -38,7 +38,7 @@ The default PID settingsa are 0, which will not enable the PID to work. The corr
 * The MC Heater PID is set to "automatic" (though I don't see what is automated... since changing PID values are still effective in the settings [Charles]). 
 
 ### Still Heater
-* Still Heater: P = 0.19, I = 1, D = 1, Power_max = 1 mW [Used as of 2021/08/05]. The maximum power is limited for protection of the serial cables. It looks like oscillations on the Still stage is caused by un-optimized PID parameters.
+* Still Heater: P = 0.19, I = 1, D = 1, Power_max = 1 mW [Used as of 2021/08/05]. The maximum power is limited for protection of the serial cables. It looks like oscillations on the Still stage are caused by un-optimized PID parameters.
 (https://elog.lns.mit.edu:8443/Despereaux/50)
 * The Still Heater PID is set to "automatic". The higher the still temperature, in general the more cooling power we have since it increases the He-3 circulation rate, but higher still temperature also decreases the efficiency since He-4 is also being circulated and returning He-3 is at a higher temperature (T_i in the Wikipedia). See the [Wikipedia](https://en.wikipedia.org/wiki/Dilution_refrigerator) on dilution fridges. Generally a temperature at about 890 mK to 930 mK is good enough.
 
