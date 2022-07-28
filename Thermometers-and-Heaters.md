@@ -1,8 +1,8 @@
 ## Connection
 
 Both the heater and thermometers are connected through TCP/IP
-* Thermometers: 192.168.0.61
-* Heaters: 192.168.0.63
+* Thermometers: 192.168.0.31
+* Heaters: 192.168.0.32
 
 ## Debugging Thermometers and the MACRT software
 
@@ -31,6 +31,8 @@ The default PID settingsa are 0, which will not enable the PID to work. The corr
 - When the PID parameters are "automatic", the *Hold* and *Fixed* settings (covered below) are disabled, and the set point is the desired temperature.
 - When the PID parameters are "manual", the *Hold* and *Fixed* settings are enabled. *Hold* means holding the current power level to the heater. *Fixed* means outputting the power level set in the set point. 
 - Make sure the temperature sensor are correct in the corresponding PID settings for each stage.
+- If in the Heater module you cannot select the thermometer to be used, go into the web browser and type in the name of the thermoeter (158) and see if the channel and name bar becomes green. 
+- The "use analog input" checkbox can only be applied to 1 of the heaters for more precise control.
 
 ### MC Heater
 * MC Heater: P = 1m, I = 100m, D = 100m, Power_max = 200 uW (A max power of 100 uW can get you to about 100 mK) [Used as of 2021/07/19].
