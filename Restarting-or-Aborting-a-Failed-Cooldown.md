@@ -3,3 +3,7 @@ Once automation is stopped, it can be restarted by clicking on the Cryoconcepts 
 Alternatively, if the automation is not working properly and the cooldown needs to be aborted, the fridge can manually be placed in the below state in order to collect all mix. The reading on the tank in the diagram should reach 100% within a few minutes. The system can be left in this state for a few hours to ensure that all mix is collected before closing the manual valve to the tank. (Note that the OVC pumps and V30/V31 do not need to be on).
 
 [[/images/mix_collection.png|Example Fridge Diagram]]
+
+**Important**: When restarting a cool down using an automatic cycle, please ensure that the pulse tube is turned on manually and working before pressing the "start" button. After that, the correct automatic cycle should show like this: 
+
+[[/images/automatic_cycle.png|Automatic Cycle]]
