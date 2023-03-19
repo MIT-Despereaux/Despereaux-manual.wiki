@@ -7,3 +7,7 @@ Alternatively, if the automation is not working properly and the cooldown needs 
 **Important**: When restarting a cool down using an automatic cycle, please ensure that the pulse tube is turned on manually and working before pressing the "start" button. After that, the correct automatic cycle should show like this: 
 
 <img src=https://github.com/MIT-Despereaux/Despereaux-manual/blob/master/images/automatic_cycle.png width=500 height=900>
+
+For automatic warm-up procedure: [Click "Start" -> stop automatic cycle] -> [Click "Stop" -> uncheck "reference to 4K" (if the thermometer is not working) -> then start automatic back to dump]. The fridge should revert back to fast pumping and the following state.
+
+<img src=https://github.com/MIT-Despereaux/Despereaux-manual/blob/master/images/automatic_warmup.png width=500 height=900>
