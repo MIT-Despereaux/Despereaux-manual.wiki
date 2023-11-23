@@ -1,7 +1,7 @@
 ## Connection
 
 Both the heater and thermometers are connected through TCP/IP
-* Thermometers: 192.168.0.31
+* Thermometers: 192.168.0.61
 * Heaters: 192.168.0.32
 
 ## Debugging Thermometers and the MACRT software
