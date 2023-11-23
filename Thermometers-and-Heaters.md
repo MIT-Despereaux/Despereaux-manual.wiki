@@ -35,7 +35,7 @@ The default PID settingsa are 0, which will not enable the PID to work. The corr
 - The "use analog input" checkbox can only be applied to 1 of the heaters for more precise control.
 
 ### MC Heater
-* MC Heater: P = 1m, I = 100m, D = 100m, Power_max = 200 uW (A max power of 100 uW can get you to about 100 mK) [Used as of 2021/07/19].
+* MC Heater: P = 2m, I = 10m, D = 10m, Power_max = 200 uW (A max power of 100 uW can get you to about 100 mK) [Used as of 2023/11/22].
 (https://elog.lns.mit.edu:8443/Despereaux/54)
 * The MC Heater PID is set to "automatic" (though I don't see what is automated... since changing PID values are still effective in the settings [Charles]). 
 
