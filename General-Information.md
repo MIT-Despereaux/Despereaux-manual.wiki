@@ -5,4 +5,4 @@ These pages contain information that should generally be useful for Cryoconcepts
 * [[One Shot|Performing a One Shot Test]]
 * [[PT Head Realignment|Pulse Tube Head Realignment]]
 * [[Software Errors|Software Errors]]
-* [[[Thermometers and Heaters|Thermometers-and-Heaters]]
+* [[Thermometers and Heaters|Thermometers-and-Heaters]]
